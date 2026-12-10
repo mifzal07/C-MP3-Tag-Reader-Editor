@@ -1,0 +1,15 @@
+# Compiled files
+*.o
+*.out
+*.exe
+
+# Project executable
+mp3reader
+
+# Build directories
+build/
+Debug/
+Release/
+
+# VS Code settings
+.vscode/
